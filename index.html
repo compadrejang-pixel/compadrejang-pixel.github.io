@@ -3,44 +3,71 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>실무노트26 · 무료 급여·노무·건설일용직 계산기 모음</title>
-  <meta name="description" content="2026·2027 확정 요율 반영 무료 급여·4대보험·건설일용직·통상시급·퇴직금 계산기와 근로감독 사전 점검표." />
+  <title>실무노트26 · 무료 급여·노무·세무·현장 계산기 & 가이드</title>
+  <meta name="description" content="법령·고시 원문을 반영한 2026·2027 급여·4대보험·건설일용직 무료 계산기와 실무 가이드 모음." />
   <meta name="google-adsense-account" content="ca-pub-9511564719640606" />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9511564719640606" crossorigin="anonymous"></script>
   <style>
     * { box-sizing: border-box; word-break: keep-all; }
     body { margin: 0; font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.6; }
-    header { background: #1b365d; color: #fff; padding: 56px 20px 44px; text-align: center; border-bottom: 4px solid #c59b27; }
+    header { background: #1b365d; color: #fff; padding: 52px 20px 42px; text-align: center; border-bottom: 4px solid #c59b27; }
     header h1 { margin: 0; font-size: 32px; letter-spacing: -0.02em; }
-    header p { margin: 12px auto 0; max-width: 640px; color: #e2e8f0; font-size: 16px; }
-    main { max-width: 860px; margin: 36px auto; padding: 0 20px; }
-    .card { background: #fff; border: 1px solid #cbd5e1; border-left: 5px solid #1b365d; border-radius: 10px; padding: 24px; margin-bottom: 18px; }
-    .card h2 { margin: 0 0 8px; font-size: 20px; color: #1b365d; }
-    .card p { margin: 0 0 14px; color: #475569; font-size: 15px; }
+    header p { margin: 12px auto 0; max-width: 660px; color: #e2e8f0; font-size: 16px; }
+    main { max-width: 880px; margin: 34px auto; padding: 0 20px; }
+    .hero-card { background: #fff; border: 1px solid #cbd5e1; border-left: 6px solid #c59b27; border-radius: 10px; padding: 26px; margin-bottom: 28px; }
+    .hero-card h2 { margin: 0 0 8px; font-size: 21px; color: #1b365d; }
+    .hero-card p { margin: 0 0 14px; color: #475569; font-size: 15px; }
     .btn { display: inline-block; background: #1b365d; color: #fff; text-decoration: none; padding: 11px 20px; border-radius: 6px; font-weight: 700; font-size: 14.5px; }
     .btn:hover { background: #1e3a5f; }
-    footer { max-width: 860px; margin: 32px auto 48px; padding: 16px 20px; border-top: 1px solid #cbd5e1; font-size: 13px; color: #64748b; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    h2.sec { color: #1b365d; font-size: 20px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #cbd5e1; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    .gcard { background: #fff; border: 1px solid #cbd5e1; border-top: 4px solid #1b365d; border-radius: 8px; padding: 18px; text-decoration: none; color: inherit; display: flex; flex-direction: column; justify-content: space-between; }
+    .gcard:hover { border-top-color: #c59b27; box-shadow: 0 6px 16px rgba(15,23,42,0.08); }
+    .gcard h3 { margin: 0 0 6px; font-size: 16.5px; color: #1b365d; line-height: 1.35; }
+    .gcard p { margin: 0 0 12px; font-size: 13.5px; color: #475569; }
+    .gcard span { font-size: 12.5px; font-weight: 700; color: #9a7414; }
+    footer { max-width: 880px; margin: 34px auto 48px; padding: 16px 20px; border-top: 1px solid #cbd5e1; font-size: 13px; color: #64748b; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
     footer a { color: #1d4ed8; text-decoration: none; }
   </style>
 </head>
 <body>
   <header>
-    <h1>실무노트26 · 무료 실무 계산기</h1>
-    <p>법령·고시 원문을 반영해 브라우저에서 바로 계산하는 무료 실무 도구입니다. 입력한 수치는 서버에 저장되지 않습니다.</p>
+    <h1>실무노트26 · 무료 계산기 & 실무 가이드</h1>
+    <p>공개된 법령·고시 원문을 기준으로 정리한 무료 계산기와 실무 해설입니다. 모든 수치는 브라우저 내에서만 계산되며 서버에 저장되지 않습니다.</p>
   </header>
   <main>
-    <div class="card">
+    <div class="hero-card">
       <h2>2026·2027 급여·4대보험·건설일용직·퇴직금 계산기</h2>
-      <p>국민연금(9.5%→10.0%), 건강보험(7.19%), 장기요양(13.14%→13.90%), 최저임금(10,320→10,700원), 산재보험 업종별 요율표, 건설일용직 원천징수·퇴직공제(8,700원), 근로감독 12가지 자가진단을 한 곳에서 바로 확인하세요.</p>
-      <a class="btn" href="./hr-calc-2026/">계산기 바로 열기 →</a>
+      <p>국민연금(9.5%→10.0%), 건강보험(7.19%), 장기요양(13.14%→13.90%), 최저임금(10,320→10,700원), 산재보험 업종별 요율표, 건설일용직 원천징수·퇴직공제(8,700원), 근로감독 12가지 자가진단.</p>
+      <a class="btn" href="./hr-calc-2026/">무료 계산기 바로 열기 →</a>
     </div>
-    <div class="card">
-      <h2>2026·2027 확정 변경 핵심 요약</h2>
-      <p>연도별 주요 요율 변경과 시행일(2027.1.8 건설 전자카드 단말기 과태료 300만 원 이하 신설 등)을 참고해 급여·노무·현장 점검에 활용하실 수 있습니다. 모든 계산 결과는 참고 추정치이며 노무·세무·법률 자문이 아닙니다.</p>
+
+    <h2 class="sec">법령 원문 기준 실무 가이드</h2>
+    <div class="grid">
+      <a class="gcard" href="./guides/2027-minimum-wage-insurance.html">
+        <div><h3>2026 vs 2027 최저임금 · 4대보험 확정 변경 비교</h3><p>최저임금 10,700원, 국민연금 10.0%, 장기요양 13.90%, 주휴수당 기준 정리.</p></div>
+        <span>읽기 →</span>
+      </a>
+      <a class="gcard" href="./guides/parental-leave-unemployment-2026.html">
+        <div><h3>육아휴직급여 · 실업급여 상·하한액 정리</h3><p>1~3개월 250만 / 4~6개월 200만 / 7개월~ 160만 및 2027 구직급여 역전 주의.</p></div>
+        <span>읽기 →</span>
+      </a>
+      <a class="gcard" href="./guides/side-hustle-tax-health-insurance.html">
+        <div><h3>직장인 부업 세금 · 건보료 연 2,000만 원 기준</h3><p>3.3% vs 기타소득 8.8%, 사업자등록 20일 기한, 소득월액보험료 기준.</p></div>
+        <span>읽기 →</span>
+      </a>
+      <a class="gcard" href="./guides/simplified-vs-general-vat.html">
+        <div><h3>간이과세자 vs 일반과세자 · 부가세 핵심</h3><p>1억 400만 원, 납부면제 4,800만 원, 적격증빙 없는 매입 VAT 착시 방지.</p></div>
+        <span>읽기 →</span>
+      </a>
+      <a class="gcard" href="./guides/academy-refund-rental-renewal.html">
+        <div><h3>학원법 환불기준 · 주택/상가 묵시적 갱신</h3><p>학원법 별표4(5일 내 반환) 및 주택 6~2개월 / 상가 6~1개월 통지기간.</p></div>
+        <span>읽기 →</span>
+      </a>
     </div>
   </main>
   <footer>
-    <span>© 실무노트26 · 법령·고시 기준 참고 도구</span>
+    <span>© 실무노트26 · 법령·고시 기준 참고 도구 (법률·세무·노무 자문 아님)</span>
     <span><a href="./hr-calc-2026/privacy.html">개인정보처리방침 · 이용 안내</a></span>
   </footer>
 </body>
