@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1인 사업·부업 적합도 진단 | 시간·자본·성향별 추천 + 세무 체크</title>
+  <meta name="description" content="투입 가능 시간, 초기 자본, 선호 방식에 따라 나에게 맞는 부업·1인 사업 모델 6종을 비교하고 직장인 세금·건보료 연 2,000만 원 주의사항을 확인하세요." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">실무노트26 · <span>부업·1인 사업 적합도</span></a>
+      <nav class="nav-links">
+        <a href="../work-type-16/">직장 16유형</a>
+        <a href="../riasec/">직업흥미 6유형</a>
+        <a href="../hr-calc-2026/">급여 계산기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="eyebrow">SIDE HUSTLE · SOLO BUSINESS FIT</div>
+      <h1>나에게 맞는 1인 사업·부업은?<br />조건별 적합도 진단</h1>
+      <p class="hero-sub">
+        무작정 따라 시작하기 전에 <strong>주간 투입 시간 · 초기 자본 · 선호 작업 방식</strong>을 체크해
+        6가지 대표 부업 모델의 적합도를 비교하고, 직장인 겸업 시 꼭 확인해야 할 세무·건보료 기준까지 함께 봅니다.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>내 조건 선택하기 (4가지)</h2>
+      <div class="form-grid">
+        <label class="field"><span>주간 투입 가능 시간</span>
+          <select id="in-time">
+            <option value="low">주 3~5시간 (퇴근 후 틈틈이)</option>
+            <option value="mid" selected>주 6~12시간 (평일 저녁+주말)</option>
+            <option value="high">주 15시간 이상 (전업 준비)</option>
+          </select>
+        </label>
+        <label class="field"><span>초기 가용 자본</span>
+          <select id="in-cap">
+            <option value="zero" selected>0~30만 원 (무자본·저자본)</option>
+            <option value="mid">50~300만 원 (소액 테스트)</option>
+            <option value="high">300만 원 이상 (재고·장비 가능)</option>
+          </select>
+        </label>
+        <label class="field"><span>선호하는 수익 방식</span>
+          <select id="in-style">
+            <option value="digital" selected>문서·템플릿·PDF (자동 발송)</option>
+            <option value="content">글·블로그·리뷰 (광고·협찬)</option>
+            <option value="commerce">상품 소싱·판매 (커머스)</option>
+            <option value="service">직접 실행·배달·용역 (즉시 현금)</option>
+          </select>
+        </label>
+        <label class="field"><span>현재 상태 (세금·건보 체크)</span>
+          <select id="in-job">
+            <option value="emp" selected>직장인 겸업 (합산과세 주의)</option>
+            <option value="solo">전업/프리랜서</option>
+          </select>
+        </label>
+      </div>
+      <button id="btn-calc" class="btn btn-primary">적합도 결과 보기</button>
+    </section>
+
+    <section id="result-section" class="card hidden" aria-live="polite">
+      <h2>추천 부업·1인 사업 순위</h2>
+      <div id="rank-list" class="rank-list"></div>
+      <div id="tax-alert" class="tax-box"></div>
+      <div class="cross-box">
+        <strong>함께 보기:</strong>
+        <a href="../riasec/">직업흥미 6유형 적성 테스트 →</a> ·
+        <a href="../work-type-16/">직장생활 16유형 보기 →</a> ·
+        <a href="../guides/side-hustle-tax-health-insurance.html">직장인 부업 세금·건보료 가이드 →</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">© 2026 실무노트26 · 참고용 진단 도구 (세무·법률·투자 자문 아님)</footer>
+  <script src="app.js"></script>
+</body>
+</html>
