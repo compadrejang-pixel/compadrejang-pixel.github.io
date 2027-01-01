@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>직장 내 갈등·소통 스타일 5유형 진단 | 협업·협상·조율 가이드</title>
+  <meta name="description" content="갈등 관리 5유형(경쟁·협업·타협·회피·수용) 프레임워크를 참고해 업무 중 의견 충돌 시 나의 기본 소통 전략과 보완점을 확인하는 무료 자가진단 도구." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">실무노트26 · <span>갈등·소통 5유형</span></a>
+      <nav class="nav-links">
+        <a href="../work-type-16/">직장 16유형</a>
+        <a href="../riasec/">직업흥미 6유형</a>
+        <a href="../side-hustle-fit/">부업 적합도</a>
+        <a href="../hr-calc-2026/">급여 계산기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="eyebrow">CONFLICT &amp; COMMUNICATION STYLE</div>
+      <h1>의견이 부딪힐 때 나는?<br />직장 갈등·소통 5유형 진단</h1>
+      <p class="hero-sub">
+        업무 중 이견이 생겼을 때 <strong>자기주장(Assertiveness)</strong>과 <strong>협력성(Cooperativeness)</strong>의 조합에 따라
+        경쟁·협업·타협·회피·수용 5가지 소통 스타일이 나타납니다. 10문항으로 내 기본 패턴과 주의점을 확인하세요.
+      </p>
+      <button id="btn-start" class="btn btn-primary">10문항 진단 시작하기</button>
+    </section>
+
+    <section id="quiz-section" class="card hidden">
+      <div class="progress-wrap">
+        <div class="progress-meta"><span id="q-step">문항 1 / 10</span><span id="q-pct">10%</span></div>
+        <div class="progress-bar"><div id="q-fill" class="progress-fill"></div></div>
+      </div>
+      <div id="q-badge" class="badge">소통 패턴</div>
+      <h2 id="q-text" class="q-text">질문 로딩 중...</h2>
+      <div class="scale-labels"><span>전혀 그렇지 않다</span><span>보통</span><span>매우 그렇다</span></div>
+      <div class="scale-buttons">
+        <button class="scale-btn" data-val="1">1</button>
+        <button class="scale-btn" data-val="2">2</button>
+        <button class="scale-btn" data-val="3">3</button>
+        <button class="scale-btn" data-val="4">4</button>
+        <button class="scale-btn" data-val="5">5</button>
+      </div>
+    </section>
+
+    <section id="result-section" class="card hidden" aria-live="polite">
+      <div class="res-head">
+        <div>
+          <span class="badge">나의 주요 갈등·소통 스타일</span>
+          <h2 id="res-title" class="res-title">협업형</h2>
+          <p id="res-desc" class="section-sub"></p>
+        </div>
+        <button id="btn-retry" class="btn btn-primary">다시 진단하기</button>
+      </div>
+      <div id="score-bars" class="score-bars"></div>
+      <div class="info-grid">
+        <div class="panel"><h3>잘 통하는 상황</h3><p id="res-best"></p></div>
+        <div class="panel warn"><h3>주의해야 할 점</h3><p id="res-caution"></p></div>
+      </div>
+      <div class="cross-box">
+        <strong>함께 보기:</strong>
+        <a href="../work-type-16/">직장생활 16유형 궁합 →</a> ·
+        <a href="../riasec/">직업흥미 6유형 →</a> ·
+        <a href="../side-hustle-fit/">1인 사업·부업 적합도 →</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>5가지 갈등·소통 스타일 요약</h2>
+      <div class="grid5">
+        <div class="g5"><strong>경쟁형</strong><span>빠른 결단 · 기준 고수</span></div>
+        <div class="g5"><strong>협업형</strong><span>공동 대안 · 윈윈 탐색</span></div>
+        <div class="g5"><strong>타협형</strong><span>중간 지점 · 신속 합의</span></div>
+        <div class="g5"><strong>회피형</strong><span>시점 유보 · 갈등 냉각</span></div>
+        <div class="g5"><strong>수용형</strong><span>관계 유지 · 상대 우선</span></div>
+      </div>
+      <p class="note">※ 갈등 관리 5유형(Thomas-Kilmann Conflict Mode 개념)을 참고한 독립형 자가진단이며 공식 검사·상담을 대체하지 않습니다.</p>
+    </section>
+  </main>
+  <footer class="site-footer">© 2027 실무노트26 · 참고용 무료 자가진단 도구</footer>
+  <script src="app.js"></script>
+</body>
+</html>
